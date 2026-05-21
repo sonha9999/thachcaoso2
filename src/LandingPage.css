@@ -1,23 +1,21 @@
 /* ==========================================================================
-   1. RESET & VARIABLE SETUP
+   1. RESET & SETUP VARIABLE
    ========================================================================== */
-*,
-*::before,
-*::after {
+*, *::before, *::after {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
 }
 
 :root {
-  --c0: #0a0b0d;
+  --c0: #0A0B0D;
   --c1: #111318;
-  --c2: #1c1f28;
-  --c3: #262a36;
-  --accent: #e8a020;
-  --accent2: #f5c842;
-  --text: #f0ede6;
-  --muted: #8a8680;
+  --c2: #1C1F28;
+  --c3: #262A36;
+  --accent: #E8A020;
+  --accent2: #F5C842;
+  --text: #F0EDE6;
+  --muted: #8A8680;
   --line: rgba(232, 160, 32, 0.15);
   --r: 4px;
 }
@@ -29,7 +27,7 @@ html {
 body {
   background: var(--c0);
   color: var(--text);
-  font-family: "Be Vietnam Pro", sans-serif;
+  font-family: 'Be Vietnam Pro', sans-serif;
   font-weight: 300;
   overflow-x: hidden;
 }
@@ -71,8 +69,8 @@ body {
 }
 
 /* ==========================================================================
-     2. NAVIGATION BAR
-     ========================================================================== */
+   2. NAVIGATION BAR
+   ========================================================================== */
 #nav {
   position: fixed;
   top: 0;
@@ -112,7 +110,7 @@ body {
 }
 
 .logo-text {
-  font-family: "Be Vietnam Pro", sans-serif;
+  font-family: 'Be Vietnam Pro', sans-serif;
   font-size: 1.25rem;
   font-weight: 800;
   color: var(--text);
@@ -141,7 +139,7 @@ body {
 }
 
 .nav-center a::after {
-  content: "";
+  content: '';
   position: absolute;
   bottom: -4px;
   left: 0;
@@ -178,7 +176,7 @@ body {
   border: none;
   padding: 0.6rem 1.5rem;
   border-radius: var(--r);
-  font-family: "Be Vietnam Pro", sans-serif;
+  font-family: 'Be Vietnam Pro', sans-serif;
   font-weight: 700;
   font-size: 0.82rem;
   letter-spacing: 0.06em;
@@ -194,8 +192,8 @@ body {
 }
 
 /* ==========================================================================
-     3. HERO SECTION
-     ========================================================================== */
+   3. HERO SECTION
+   ========================================================================== */
 .hero {
   min-height: 100vh;
   display: flex;
@@ -209,23 +207,15 @@ body {
 .hero-grid {
   position: absolute;
   inset: 0;
-  background-image: linear-gradient(
-      rgba(232, 160, 32, 0.04) 1px,
-      transparent 1px
-    ),
-    linear-gradient(90deg, rgba(232, 160, 32, 0.04) 1px, transparent 1px);
+  background-image: linear-gradient(rgba(232, 160, 32, 0.04) 1px, transparent 1px),
+                    linear-gradient(90deg, rgba(232, 160, 32, 0.04) 1px, transparent 1px);
   background-size: 60px 60px;
   animation: gridPulse 8s ease-in-out infinite;
 }
 
 @keyframes gridPulse {
-  0%,
-  100% {
-    opacity: 0.5;
-  }
-  50% {
-    opacity: 1;
-  }
+  0%, 100% { opacity: 0.5; }
+  50% { opacity: 1; }
 }
 
 .hero-orb {
@@ -235,24 +225,14 @@ body {
   width: 700px;
   height: 700px;
   border-radius: 50%;
-  background: radial-gradient(
-    circle at 40% 40%,
-    rgba(232, 160, 32, 0.18) 0%,
-    rgba(232, 160, 32, 0.04) 50%,
-    transparent 70%
-  );
+  background: radial-gradient(circle at 40% 40%, rgba(232, 160, 32, 0.18) 0%, rgba(232, 160, 32, 0.04) 50%, transparent 70%);
   filter: blur(40px);
   animation: orbF 12s ease-in-out infinite;
 }
 
 @keyframes orbF {
-  0%,
-  100% {
-    transform: translate(0, 0);
-  }
-  50% {
-    transform: translate(-20px, 15px);
-  }
+  0%, 100% { transform: translate(0, 0); }
+  50% { transform: translate(-20px, 15px); }
 }
 
 .hero-orb2 {
@@ -262,11 +242,7 @@ body {
   width: 400px;
   height: 400px;
   border-radius: 50%;
-  background: radial-gradient(
-    circle,
-    rgba(232, 160, 32, 0.07) 0%,
-    transparent 70%
-  );
+  background: radial-gradient(circle, rgba(232, 160, 32, 0.07) 0%, transparent 70%);
   filter: blur(60px);
   animation: orbF 16s ease-in-out infinite reverse;
 }
@@ -275,7 +251,7 @@ body {
   position: absolute;
   bottom: -2rem;
   right: 3%;
-  font-family: "Playfair Display", serif;
+  font-family: 'Playfair Display', serif;
   font-size: clamp(12rem, 22vw, 22rem);
   color: rgba(232, 160, 32, 0.035);
   line-height: 1;
@@ -319,19 +295,14 @@ body {
 }
 
 @keyframes blink {
-  0%,
-  100% {
-    opacity: 1;
-  }
-  50% {
-    opacity: 0.2;
-  }
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.2; }
 }
 
 h1.hero-title {
-  font-family: "Playfair Display", serif;
+  font-family: 'Playfair Display', serif;
   font-size: clamp(3.2rem, 6vw, 6.5rem);
-  line-height: 1;
+  line-height: 1.0;
   color: var(--text);
   margin-bottom: 1.8rem;
   animation: fadeUp 0.8s 0.4s both;
@@ -352,14 +323,8 @@ h1.hero-title em {
 }
 
 @keyframes fadeUp {
-  from {
-    opacity: 0;
-    transform: translateY(24px);
-  }
-  to {
-    opacity: 1;
-    transform: translateY(0);
-  }
+  from { opacity: 0; transform: translateY(24px); }
+  to { opacity: 1; transform: translateY(0); }
 }
 
 .hero-btns {
@@ -375,7 +340,7 @@ h1.hero-title em {
   border: none;
   padding: 1rem 2.4rem;
   border-radius: var(--r);
-  font-family: "Be Vietnam Pro", sans-serif;
+  font-family: 'Be Vietnam Pro', sans-serif;
   font-weight: 700;
   font-size: 0.9rem;
   letter-spacing: 0.05em;
@@ -396,7 +361,7 @@ h1.hero-title em {
   border: 1px solid rgba(240, 237, 230, 0.15);
   padding: 1rem 2.4rem;
   border-radius: var(--r);
-  font-family: "Be Vietnam Pro", sans-serif;
+  font-family: 'Be Vietnam Pro', sans-serif;
   font-weight: 600;
   font-size: 0.9rem;
   text-transform: uppercase;
@@ -432,7 +397,7 @@ h1.hero-title em {
 }
 
 .stat-num {
-  font-family: "Playfair Display", serif;
+  font-family: 'Playfair Display', serif;
   font-size: 2.8rem;
   color: var(--accent);
   line-height: 1;
@@ -474,27 +439,15 @@ h1.hero-title em {
 }
 
 @keyframes sLine {
-  0% {
-    transform: scaleY(0);
-    transform-origin: top;
-  }
-  50% {
-    transform: scaleY(1);
-    transform-origin: top;
-  }
-  51% {
-    transform: scaleY(1);
-    transform-origin: bottom;
-  }
-  100% {
-    transform: scaleY(0);
-    transform-origin: bottom;
-  }
+  0% { transform: scaleY(0); transform-origin: top; }
+  50% { transform: scaleY(1); transform-origin: top; }
+  51% { transform: scaleY(1); transform-origin: bottom; }
+  100% { transform: scaleY(0); transform-origin: bottom; }
 }
 
 /* ==========================================================================
-     4. TICKER (BĂNG CHẠY CHỮ)
-     ========================================================================== */
+   4. TICKER (BĂNG CHẠY CHỮ)
+   ========================================================================== */
 .ticker {
   background: var(--accent);
   overflow: hidden;
@@ -517,7 +470,7 @@ h1.hero-title em {
   display: inline-flex;
   align-items: center;
   gap: 1rem;
-  font-family: "Be Vietnam Pro", sans-serif;
+  font-family: 'Be Vietnam Pro', sans-serif;
   font-weight: 700;
   font-size: 0.78rem;
   letter-spacing: 0.12em;
@@ -532,17 +485,13 @@ h1.hero-title em {
 }
 
 @keyframes tick {
-  from {
-    transform: translateX(0);
-  }
-  to {
-    transform: translateX(-50%);
-  }
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
 }
 
 /* ==========================================================================
-     5. SECTIONS STANDARD
-     ========================================================================== */
+   5. SECTIONS STANDARD
+   ========================================================================== */
 section {
   padding: 7rem 5%;
 }
@@ -560,14 +509,14 @@ section {
 }
 
 .sec-eyebrow::before {
-  content: "";
+  content: '';
   width: 24px;
   height: 2px;
   background: var(--accent);
 }
 
 h2.sec-title {
-  font-family: "Playfair Display", serif;
+  font-family: 'Playfair Display', serif;
   font-size: clamp(2.2rem, 4vw, 3.8rem);
   line-height: 1.1;
   color: var(--text);
@@ -582,8 +531,8 @@ h2.sec-title {
 }
 
 /* ==========================================================================
-     6. SERVICES SECTION
-     ========================================================================== */
+   6. SERVICES SECTION
+   ========================================================================== */
 #services {
   background: var(--c1);
   position: relative;
@@ -591,12 +540,12 @@ h2.sec-title {
 }
 
 #services::before {
-  content: "SVC";
+  content: 'SVC';
   position: absolute;
   top: 50%;
   left: -1%;
   transform: translateY(-50%);
-  font-family: "Playfair Display", serif;
+  font-family: 'Playfair Display', serif;
   font-size: 18rem;
   color: rgba(255, 255, 255, 0.012);
   pointer-events: none;
@@ -632,7 +581,7 @@ h2.sec-title {
 }
 
 .svc-card::after {
-  content: "";
+  content: '';
   position: absolute;
   left: 0;
   bottom: 0;
@@ -673,7 +622,7 @@ h2.sec-title {
 }
 
 .svc-n {
-  font-family: "Be Vietnam Pro", sans-serif;
+  font-family: 'Be Vietnam Pro', sans-serif;
   font-size: 3rem;
   font-weight: 800;
   color: rgba(232, 160, 32, 0.07);
@@ -681,7 +630,7 @@ h2.sec-title {
 }
 
 .svc-name {
-  font-family: "Be Vietnam Pro", sans-serif;
+  font-family: 'Be Vietnam Pro', sans-serif;
   font-size: 1.05rem;
   font-weight: 700;
   color: var(--text);
@@ -714,8 +663,8 @@ h2.sec-title {
 }
 
 /* ==========================================================================
-     7. ABOUT SECTION
-     ========================================================================== */
+   7. ABOUT SECTION
+   ========================================================================== */
 #about {
   background: var(--c0);
   display: grid;
@@ -750,12 +699,8 @@ h2.sec-title {
 }
 
 @keyframes spin {
-  from {
-    transform: rotate(0);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+  from { transform: rotate(0); }
+  to { transform: rotate(360deg); }
 }
 
 .about-ring-inner {
@@ -772,7 +717,7 @@ h2.sec-title {
 }
 
 .arc-num {
-  font-family: "Playfair Display", serif;
+  font-family: 'Playfair Display', serif;
   font-size: 3.5rem;
   color: var(--accent);
   line-height: 1;
@@ -844,7 +789,7 @@ h2.sec-title {
 }
 
 .feat-title {
-  font-family: "Be Vietnam Pro", sans-serif;
+  font-family: 'Be Vietnam Pro', sans-serif;
   font-size: 0.95rem;
   font-weight: 700;
   color: var(--text);
@@ -858,8 +803,8 @@ h2.sec-title {
 }
 
 /* ==========================================================================
-     8. HỆ THỐNG LƯỚI / TRƯỢT 2 HÀNG CÔNG TRÌNH CHUẨN HÓA (FLEXBOX CAROUSEL)
-     ========================================================================== */
+   8. HỆ THỐNG LƯỚI / TRƯỢT 2 HÀNG CÔNG TRÌNH CHUẨN HÓA (FLEXBOX CAROUSEL)
+   ========================================================================== */
 /* Trạng thái 1: Lưới tĩnh 3 cột thông thường khi có từ 3-6 công trình */
 .gallery-grid {
   display: grid;
@@ -945,12 +890,7 @@ h2.sec-title {
 .g-overlay {
   position: absolute;
   inset: 0;
-  background: linear-gradient(
-    to top,
-    rgba(10, 11, 13, 0.95) 0%,
-    rgba(10, 11, 13, 0.4) 50%,
-    transparent 100%
-  ) !important;
+  background: linear-gradient(to top, rgba(10, 11, 13, 0.95) 0%, rgba(10, 11, 13, 0.4) 50%, transparent 100%) !important;
   opacity: 0.85 !important;
   transition: opacity 0.35s ease;
 }
@@ -980,7 +920,7 @@ h2.sec-title {
 }
 
 .g-title {
-  font-family: "Be Vietnam Pro", sans-serif;
+  font-family: 'Be Vietnam Pro', sans-serif;
   font-size: 1.1rem !important;
   font-weight: 700;
   color: var(--text);
@@ -993,8 +933,8 @@ h2.sec-title {
 }
 
 /* ==========================================================================
-     9. CALCULATOR (BỘ TÍNH CHI PHÍ)
-     ========================================================================== */
+   9. CALCULATOR (BỘ TÍNH CHI PHÍ)
+   ========================================================================== */
 #calc {
   background: var(--c0);
   position: relative;
@@ -1002,18 +942,14 @@ h2.sec-title {
 }
 
 #calc::before {
-  content: "";
+  content: '';
   position: absolute;
   top: 0;
   right: 0;
   width: 600px;
   height: 600px;
   border-radius: 50%;
-  background: radial-gradient(
-    circle,
-    rgba(232, 160, 32, 0.05) 0%,
-    transparent 70%
-  );
+  background: radial-gradient(circle, rgba(232, 160, 32, 0.05) 0%, transparent 70%);
   pointer-events: none;
 }
 
@@ -1032,7 +968,7 @@ h2.sec-title {
 }
 
 .calc-title-bar {
-  font-family: "Be Vietnam Pro", sans-serif;
+  font-family: 'Be Vietnam Pro', sans-serif;
   font-size: 1.1rem;
   font-weight: 800;
   color: var(--text);
@@ -1043,7 +979,7 @@ h2.sec-title {
 }
 
 .calc-title-bar::before {
-  content: "";
+  content: '';
   width: 4px;
   height: 20px;
   background: var(--accent);
@@ -1064,22 +1000,20 @@ h2.sec-title {
   margin-bottom: 0.6rem;
 }
 
-.form-select,
-.form-input {
+.form-select, .form-input {
   width: 100%;
   background: var(--c3);
   border: 1px solid var(--line);
   color: var(--text);
   padding: 0.8rem 1rem;
   border-radius: var(--r);
-  font-family: "Be Vietnam Pro", sans-serif;
+  font-family: 'Be Vietnam Pro', sans-serif;
   font-size: 0.92rem;
   transition: border-color 0.25s;
   appearance: none;
 }
 
-.form-select:focus,
-.form-input:focus {
+.form-select:focus, .form-input:focus {
   outline: none;
   border-color: var(--accent);
 }
@@ -1103,10 +1037,10 @@ h2.sec-title {
 .range-val span:last-child {
   color: var(--accent);
   font-weight: 700;
-  font-family: "Be Vietnam Pro", sans-serif;
+  font-family: 'Be Vietnam Pro', sans-serif;
 }
 
-input[type="range"] {
+input[type=range] {
   -webkit-appearance: none;
   width: 100%;
   height: 4px;
@@ -1115,7 +1049,7 @@ input[type="range"] {
   outline: none;
 }
 
-input[type="range"]::-webkit-slider-thumb {
+input[type=range]::-webkit-slider-thumb {
   -webkit-appearance: none;
   width: 18px;
   height: 18px;
@@ -1131,7 +1065,7 @@ input[type="range"]::-webkit-slider-thumb {
   border: none;
   padding: 1rem;
   border-radius: var(--r);
-  font-family: "Be Vietnam Pro", sans-serif;
+  font-family: 'Be Vietnam Pro', sans-serif;
   font-weight: 800;
   font-size: 0.95rem;
   letter-spacing: 0.06em;
@@ -1170,7 +1104,7 @@ input[type="range"]::-webkit-slider-thumb {
 }
 
 .result-price {
-  font-family: "Playfair Display", serif;
+  font-family: 'Playfair Display', serif;
   font-size: 3rem;
   color: var(--accent);
   line-height: 1;
@@ -1203,7 +1137,7 @@ input[type="range"]::-webkit-slider-thumb {
 .rb-val {
   color: var(--text);
   font-weight: 600;
-  font-family: "Be Vietnam Pro", sans-serif;
+  font-family: 'Be Vietnam Pro', sans-serif;
 }
 
 .rb-div {
@@ -1237,8 +1171,8 @@ input[type="range"]::-webkit-slider-thumb {
 }
 
 /* ==========================================================================
-     10. MATERIALS SECTION
-     ========================================================================== */
+   10. MATERIALS SECTION
+   ========================================================================== */
 #materials {
   background: var(--c1);
 }
@@ -1275,7 +1209,7 @@ input[type="range"]::-webkit-slider-thumb {
 }
 
 .mat-name {
-  font-family: "Be Vietnam Pro", sans-serif;
+  font-family: 'Be Vietnam Pro', sans-serif;
   font-size: 1.05rem;
   font-weight: 700;
   color: var(--text);
@@ -1319,8 +1253,8 @@ input[type="range"]::-webkit-slider-thumb {
 }
 
 /* ==========================================================================
-     11. PROCESS SECTION
-     ========================================================================== */
+   11. PROCESS SECTION
+   ========================================================================== */
 #process {
   background: var(--c0);
 }
@@ -1334,19 +1268,13 @@ input[type="range"]::-webkit-slider-thumb {
 }
 
 .process-grid::before {
-  content: "";
+  content: '';
   position: absolute;
   top: 2.5rem;
   left: calc(10% + 1.5rem);
   right: calc(10% + 1.5rem);
   height: 1px;
-  background: linear-gradient(
-    to right,
-    transparent,
-    var(--line) 20%,
-    var(--line) 80%,
-    transparent
-  );
+  background: linear-gradient(to right, transparent, var(--line) 20%, var(--line) 80%, transparent);
 }
 
 .proc-step {
@@ -1366,7 +1294,7 @@ input[type="range"]::-webkit-slider-thumb {
   display: flex;
   align-items: center;
   justify-content: center;
-  font-family: "Playfair Display", serif;
+  font-family: 'Playfair Display', serif;
   font-size: 1.1rem;
   color: var(--accent);
   margin: 0 auto 1.5rem;
@@ -1388,7 +1316,7 @@ input[type="range"]::-webkit-slider-thumb {
 }
 
 .proc-name {
-  font-family: "Be Vietnam Pro", sans-serif;
+  font-family: 'Be Vietnam Pro', sans-serif;
   font-size: 0.88rem;
   font-weight: 700;
   color: var(--text);
@@ -1402,8 +1330,8 @@ input[type="range"]::-webkit-slider-thumb {
 }
 
 /* ==========================================================================
-     12. REVIEWS SECTION (ĐÁNH GIÁ ĐỘNG)
-     ========================================================================== */
+   12. REVIEWS SECTION (ĐÁNH GIÁ ĐỘNG)
+   ========================================================================== */
 #reviews {
   background: var(--c1);
 }
@@ -1424,7 +1352,7 @@ input[type="range"]::-webkit-slider-thumb {
 }
 
 .rating-num {
-  font-family: "Playfair Display", serif;
+  font-family: 'Playfair Display', serif;
   font-size: 4rem;
   color: var(--accent);
   line-height: 1;
@@ -1472,7 +1400,7 @@ input[type="range"]::-webkit-slider-thumb {
   position: absolute;
   top: 1.2rem;
   right: 1.8rem;
-  font-family: "Playfair Display", serif;
+  font-family: 'Playfair Display', serif;
   font-size: 4rem;
   color: rgba(232, 160, 32, 0.1);
   line-height: 1;
@@ -1503,7 +1431,7 @@ input[type="range"]::-webkit-slider-thumb {
   width: 40px;
   height: 40px;
   border-radius: 50%;
-  background: linear-gradient(135deg, var(--accent), #8b6520);
+  background: linear-gradient(135deg, var(--accent), #8B6520);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -1533,8 +1461,8 @@ input[type="range"]::-webkit-slider-thumb {
 }
 
 /* ==========================================================================
-     13. WHY CHOOSE US
-     ========================================================================== */
+   13. WHY CHOOSE US
+   ========================================================================== */
 #why {
   background: var(--c0);
   padding: 7rem 5%;
@@ -1565,24 +1493,17 @@ input[type="range"]::-webkit-slider-thumb {
 }
 
 .why-card-main::before {
-  content: "";
+  content: '';
   position: absolute;
   inset: 0;
-  background: radial-gradient(
-    ellipse at 70% 30%,
-    rgba(232, 160, 32, 0.08) 0%,
-    transparent 65%
-  );
+  background: radial-gradient(ellipse at 70% 30%, rgba(232, 160, 32, 0.08) 0%, transparent 65%);
 }
 
 .why-grid-bg {
   position: absolute;
   inset: 0;
-  background-image: linear-gradient(
-      rgba(232, 160, 32, 0.03) 1px,
-      transparent 1px
-    ),
-    linear-gradient(90deg, rgba(232, 160, 32, 0.03) 1px, transparent 1px);
+  background-image: linear-gradient(rgba(232, 160, 32, 0.03) 1px, transparent 1px),
+                    linear-gradient(90deg, rgba(232, 160, 32, 0.03) 1px, transparent 1px);
   background-size: 30px 30px;
 }
 
@@ -1598,7 +1519,7 @@ input[type="range"]::-webkit-slider-thumb {
 }
 
 .why-big {
-  font-family: "Playfair Display", serif;
+  font-family: 'Playfair Display', serif;
   font-size: 3.5rem;
   color: var(--text);
   line-height: 1.05;
@@ -1614,7 +1535,7 @@ input[type="range"]::-webkit-slider-thumb {
   color: var(--c0);
   border-radius: 10px;
   padding: 1.2rem 1.6rem;
-  font-family: "Be Vietnam Pro", sans-serif;
+  font-family: 'Be Vietnam Pro', sans-serif;
   font-weight: 800;
 }
 
@@ -1666,7 +1587,7 @@ input[type="range"]::-webkit-slider-thumb {
 }
 
 .why-item-title {
-  font-family: "Be Vietnam Pro", sans-serif;
+  font-family: 'Be Vietnam Pro', sans-serif;
   font-size: 0.95rem;
   font-weight: 700;
   color: var(--text);
@@ -1680,8 +1601,8 @@ input[type="range"]::-webkit-slider-thumb {
 }
 
 /* ==========================================================================
-     14. CALL TO ACTION (CTA)
-     ========================================================================== */
+   14. CALL TO ACTION (CTA)
+   ========================================================================== */
 #cta {
   background: var(--accent);
   padding: 6rem 5%;
@@ -1690,7 +1611,7 @@ input[type="range"]::-webkit-slider-thumb {
 }
 
 #cta::before {
-  content: "";
+  content: '';
   position: absolute;
   top: -50%;
   right: -5%;
@@ -1711,7 +1632,7 @@ input[type="range"]::-webkit-slider-thumb {
 }
 
 .cta-text h2 {
-  font-family: "Playfair Display", serif;
+  font-family: 'Playfair Display', serif;
   font-size: clamp(2rem, 4vw, 3.5rem);
   color: var(--c0);
   line-height: 1.1;
@@ -1739,7 +1660,7 @@ input[type="range"]::-webkit-slider-thumb {
   border: none;
   padding: 1.1rem 2.5rem;
   border-radius: var(--r);
-  font-family: "Be Vietnam Pro", sans-serif;
+  font-family: 'Be Vietnam Pro', sans-serif;
   font-weight: 800;
   font-size: 0.92rem;
   text-transform: uppercase;
@@ -1754,7 +1675,7 @@ input[type="range"]::-webkit-slider-thumb {
 }
 
 .cta-phone-big {
-  font-family: "Playfair Display", serif;
+  font-family: 'Playfair Display', serif;
   font-size: 1.6rem;
   color: var(--c0);
   text-align: center;
@@ -1769,8 +1690,8 @@ input[type="range"]::-webkit-slider-thumb {
 }
 
 /* ==========================================================================
-     15. CONTACT FORM
-     ========================================================================== */
+   15. CONTACT FORM
+   ========================================================================== */
 #contact {
   background: var(--c1);
   padding: 7rem 5%;
@@ -1841,7 +1762,7 @@ input[type="range"]::-webkit-slider-thumb {
 }
 
 .cf-title {
-  font-family: "Be Vietnam Pro", sans-serif;
+  font-family: 'Be Vietnam Pro', sans-serif;
   font-size: 1.1rem;
   font-weight: 800;
   color: var(--text);
@@ -1852,7 +1773,7 @@ input[type="range"]::-webkit-slider-thumb {
 }
 
 .cf-title::before {
-  content: "";
+  content: '';
   width: 4px;
   height: 20px;
   background: var(--accent);
@@ -1880,24 +1801,20 @@ input[type="range"]::-webkit-slider-thumb {
   margin-bottom: 0.5rem;
 }
 
-.cf-input,
-.cf-select,
-.cf-textarea {
+.cf-input, .cf-select, .cf-textarea {
   width: 100%;
   background: var(--c3);
   border: 1px solid var(--line);
   color: var(--text);
   padding: 0.8rem 1rem;
   border-radius: var(--r);
-  font-family: "Be Vietnam Pro", sans-serif;
+  font-family: 'Be Vietnam Pro', sans-serif;
   font-size: 0.9rem;
   transition: border-color 0.25s;
   appearance: none;
 }
 
-.cf-input:focus,
-.cf-select:focus,
-.cf-textarea:focus {
+.cf-input:focus, .cf-select:focus, .cf-textarea:focus {
   outline: none;
   border-color: var(--accent);
 }
@@ -1919,7 +1836,7 @@ input[type="range"]::-webkit-slider-thumb {
   border: none;
   padding: 1rem;
   border-radius: var(--r);
-  font-family: "Be Vietnam Pro", sans-serif;
+  font-family: 'Be Vietnam Pro', sans-serif;
   font-weight: 800;
   font-size: 0.95rem;
   letter-spacing: 0.06em;
@@ -1950,8 +1867,8 @@ input[type="range"]::-webkit-slider-thumb {
 }
 
 /* ==========================================================================
-     16. FOOTER
-     ========================================================================== */
+   16. FOOTER
+   ========================================================================== */
 footer {
   background: var(--c0);
   border-top: 1px solid var(--line);
@@ -2004,7 +1921,7 @@ footer {
 }
 
 .footer-col h4 {
-  font-family: "Be Vietnam Pro", sans-serif;
+  font-family: 'Be Vietnam Pro', sans-serif;
   font-size: 0.72rem;
   font-weight: 700;
   letter-spacing: 0.18em;
@@ -2081,8 +1998,8 @@ footer {
 }
 
 /* ==========================================================================
-     17. LIGHTBOX MODAL (SLIDESHOW XEM NHIỀU ẢNH)
-     ========================================================================== */
+   17. LIGHTBOX MODAL (SLIDESHOW XEM NHIỀU ẢNH)
+   ========================================================================== */
 .lightbox-modal {
   position: fixed;
   inset: 0;
@@ -2153,8 +2070,7 @@ footer {
   font-size: 5rem;
 }
 
-.lightbox-prev,
-.lightbox-next {
+.lightbox-prev, .lightbox-next {
   position: absolute;
   top: 50%;
   transform: translateY(-50%);
@@ -2173,18 +2089,13 @@ footer {
   z-index: 5;
 }
 
-.lightbox-prev:hover,
-.lightbox-next:hover {
+.lightbox-prev:hover, .lightbox-next:hover {
   background: var(--accent);
   color: var(--c0);
 }
 
-.lightbox-prev {
-  left: 1rem;
-}
-.lightbox-next {
-  right: 1rem;
-}
+.lightbox-prev { left: 1rem; }
+.lightbox-next { right: 1rem; }
 
 .lightbox-footer {
   padding: 1.5rem 2rem;
@@ -2196,7 +2107,7 @@ footer {
 }
 
 .lightbox-title {
-  font-family: "Playfair Display", serif;
+  font-family: 'Playfair Display', serif;
   font-size: 1.3rem;
   color: var(--text);
   margin-bottom: 0.3rem;
@@ -2217,17 +2128,13 @@ footer {
 }
 
 @keyframes fadeIn {
-  from {
-    opacity: 0;
-  }
-  to {
-    opacity: 1;
-  }
+  from { opacity: 0; }
+  to { opacity: 1; }
 }
 
 /* ==========================================================================
-     18. ZALO + PHONE FLOATING WIDGET
-     ========================================================================== */
+   18. ZALO + PHONE FLOATING WIDGET
+   ========================================================================== */
 #zalo-float {
   position: fixed;
   bottom: 2rem;
@@ -2249,7 +2156,7 @@ footer {
   height: 52px;
   padding: 0 1.2rem;
   border-radius: 999px;
-  background: #0068ff;
+  background: #0068FF;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -2259,7 +2166,7 @@ footer {
   animation: zPulse 2.5s ease-in-out infinite;
   transition: transform 0.2s;
   flex-shrink: 0;
-  font-family: "Be Vietnam Pro", sans-serif;
+  font-family: 'Be Vietnam Pro', sans-serif;
   font-size: 0.82rem;
   font-weight: 800;
   color: white;
@@ -2273,14 +2180,8 @@ footer {
 }
 
 @keyframes zPulse {
-  0%,
-  100% {
-    box-shadow: 0 4px 20px rgba(0, 104, 255, 0.4);
-  }
-  50% {
-    box-shadow: 0 4px 30px rgba(0, 104, 255, 0.75),
-      0 0 0 8px rgba(0, 104, 255, 0.12);
-  }
+  0%, 100% { box-shadow: 0 4px 20px rgba(0, 104, 255, 0.4); }
+  50% { box-shadow: 0 4px 30px rgba(0, 104, 255, 0.75), 0 0 0 8px rgba(0, 104, 255, 0.12); }
 }
 
 .zalo-btn svg {
@@ -2310,14 +2211,8 @@ footer {
 }
 
 @keyframes phPulse {
-  0%,
-  100% {
-    box-shadow: 0 4px 20px rgba(232, 160, 32, 0.4);
-  }
-  50% {
-    box-shadow: 0 4px 30px rgba(232, 160, 32, 0.7),
-      0 0 0 8px rgba(232, 160, 32, 0.1);
-  }
+  0%, 100% { box-shadow: 0 4px 20px rgba(232, 160, 32, 0.4); }
+  50% { box-shadow: 0 4px 30px rgba(232, 160, 32, 0.7), 0 0 0 8px rgba(232, 160, 32, 0.1); }
 }
 
 .zf-label {
@@ -2341,8 +2236,8 @@ footer {
 }
 
 /* ==========================================================================
-     19. MOBILE MENU (MENU DI ĐỘNG)
-     ========================================================================== */
+   19. MOBILE MENU (MENU DI ĐỘNG)
+   ========================================================================== */
 .mobile-menu-btn {
   display: none;
   background: none;
@@ -2374,7 +2269,7 @@ footer {
 }
 
 #mobile-menu a {
-  font-family: "Playfair Display", serif;
+  font-family: 'Playfair Display', serif;
   font-size: 2.2rem;
   color: var(--text);
   text-decoration: none;
@@ -2402,8 +2297,8 @@ footer {
 }
 
 /* ==========================================================================
-     20. MAP SECTION FULL BLEED (BẢN ĐỒ TO RỘNG TRÀN VIỀN)
-     ========================================================================== */
+   20. MAP SECTION FULL BLEED (BẢN ĐỒ TO RỘNG TRÀN VIỀN)
+   ========================================================================== */
 #map-section {
   padding: 0 !important;
   background: var(--c0);
@@ -2462,7 +2357,7 @@ footer {
   width: 100%;
   height: 520px !important;
   border: none;
-  filter: grayscale(1) invert(1) contrast(0.85) brightness(0.7) saturate(0.6);
+  filter: grayscale(1) invert(1) contrast(.85) brightness(.7) saturate(.6);
   display: block;
 }
 
@@ -2480,11 +2375,10 @@ footer {
 }
 
 /* ==========================================================================
-     21. RESPONSIVE FOR MOBILE & TABLET (TỐI ƯU HOÀN TOÀN VUỐT CHẠM)
-     ========================================================================== */
+   21. RESPONSIVE FOR MOBILE & TABLET (TỐI ƯU HOÀN TOÀN VUỐT CHẠM)
+   ========================================================================== */
 @media (pointer: coarse) {
-  #cursor,
-  #cursor-ring {
+  #cursor, #cursor-ring {
     display: none !important;
   }
   body {
@@ -2492,12 +2386,31 @@ footer {
   }
 }
 
+@media (max-width: 1200px) {
+  .hero-content {
+    gap: 2rem;
+  }
+  .contact-wrap {
+    gap: 3rem;
+  }
+  .footer-grid {
+    gap: 2rem;
+  }
+}
+
 @media (max-width: 1024px) {
+  section {
+    padding: 6rem 5% !important;
+  }
   .hero-content {
     grid-template-columns: 1fr;
+    gap: 3rem;
   }
   .hero-right {
     flex-direction: row;
+    justify-content: flex-start;
+    flex-wrap: wrap;
+    gap: 1rem;
   }
   #about {
     grid-template-columns: 1fr;
@@ -2507,9 +2420,13 @@ footer {
   }
   .calc-wrap {
     grid-template-columns: 1fr;
+    gap: 3rem;
+  }
+  .calc-result {
+    position: static;
   }
   .mat-grid {
-    grid-template-columns: 1fr 1fr;
+    grid-template-columns: repeat(2, 1fr);
   }
   .process-grid {
     grid-template-columns: repeat(3, 1fr);
@@ -2519,19 +2436,24 @@ footer {
     display: none;
   }
   .reviews-grid {
-    grid-template-columns: 1fr 1fr;
+    grid-template-columns: repeat(2, 1fr);
   }
   .why-wrap {
     grid-template-columns: 1fr;
+    gap: 3rem;
+  }
+  .why-card-main {
+    aspect-ratio: 16/10;
   }
   .cta-inner {
     grid-template-columns: 1fr;
+    gap: 3rem;
   }
   .footer-grid {
-    grid-template-columns: 1fr 1fr;
+    grid-template-columns: repeat(2, 1fr);
     gap: 2.5rem;
   }
-
+  
   .gallery-grid {
     grid-template-columns: repeat(2, 1fr);
   }
@@ -2556,20 +2478,30 @@ footer {
     grid-template-columns: 1fr;
   }
   .process-grid {
-    grid-template-columns: 1fr 1fr;
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
   }
   .reviews-grid {
     grid-template-columns: 1fr !important;
-    gap: 1.2rem !important;
+    gap: 1.5rem !important;
   }
   .footer-grid {
     grid-template-columns: 1fr;
+    gap: 2rem;
   }
   .nav-center {
     display: none;
   }
+  .nav-right .btn-nav {
+    display: none; /* Ẩn nút phụ trên thanh điều hướng mobile */
+  }
   .hero-btns {
     flex-direction: column;
+    width: 100%;
+  }
+  .hero-btns .btn-primary, .hero-btns .btn-ghost {
+    width: 100%;
+    text-align: center;
   }
   .lightbox-main-view {
     height: 300px !important;
@@ -2587,13 +2519,33 @@ footer {
     height: 34px;
     font-size: 1rem;
   }
-  .lightbox-prev,
-  .lightbox-next {
+  .lightbox-prev, .lightbox-next {
     width: 36px;
     height: 36px;
     font-size: 1.1rem;
   }
-
+  
+  /* Cải thiện tối ưu Form liên hệ trên Mobile */
+  .contact-wrap {
+    grid-template-columns: 1fr;
+    gap: 2.5rem;
+  }
+  .contact-form-box {
+    padding: 1.5rem !important; /* Giảm padding lề tránh bóp nghẹt form */
+  }
+  .cf-title {
+    font-size: 1rem;
+    margin-bottom: 1.5rem;
+  }
+  .cf-row {
+    grid-template-columns: 1fr !important; /* Xếp dọc hoàn toàn các cột nhập */
+    gap: 0 !important;
+  }
+  .cf-field {
+    margin-bottom: 1rem;
+  }
+  
+  /* Cải thiện bản đồ trên Mobile */
   #map-section {
     padding: 0 !important;
   }
@@ -2604,11 +2556,13 @@ footer {
     width: 100%;
     box-shadow: none;
     border: none;
+    padding: 1.5rem 1.2rem;
   }
   .map-frame {
     height: 350px !important;
   }
-
+  
+  /* Cải thiện phần Carousel công trình trên Mobile */
   .gallery-grid {
     grid-template-columns: 1fr !important;
   }
@@ -2620,47 +2574,115 @@ footer {
     width: calc(100% - 1rem) !important;
     height: calc(50% - 0.5rem) !important;
   }
-
+  
   .mobile-menu-btn {
     display: flex;
   }
 }
 
-/* KHÔI PHỤC CON TRÒ CHUỘT MẶC ĐỊNH */
-body,
-a,
-button,
-select,
-input,
-.g-item,
-.filter-btn,
-.btn-primary,
-.btn-ghost,
-.btn-nav,
-.calc-btn,
-.cf-submit,
-.zalo-btn,
-.phone-btn,
-.mobile-menu-btn,
-.mobile-close {
+@media (max-width: 480px) {
+  h1.hero-title {
+    font-size: 2.2rem !important; /* Tránh tràn vỡ lề trên màn hình dọc nhỏ */
+    line-height: 1.15;
+  }
+  h2.sec-title {
+    font-size: 1.7rem !important;
+    line-height: 1.2;
+  }
+  .sec-desc {
+    font-size: 0.9rem;
+  }
+  .hero-sub {
+    font-size: 0.9rem;
+  }
+  .stat-box {
+    width: 100%;
+    padding: 1rem;
+    text-align: center;
+  }
+  .stat-num {
+    font-size: 2.2rem;
+  }
+  .calc-form {
+    padding: 1.5rem;
+  }
+  .calc-title-bar {
+    font-size: 1rem;
+  }
+  .result-box {
+    padding: 1.5rem;
+  }
+  .result-price {
+    font-size: 2.2rem;
+  }
+  .mat-grid {
+    grid-template-columns: 1fr;
+  }
+  .mat-card {
+    padding: 1.5rem;
+  }
+  .review-card {
+    padding: 1.5rem !important;
+  }
+  .why-card-main {
+    padding: 1.5rem;
+  }
+  .why-big {
+    font-size: 2.2rem;
+  }
+  .why-float {
+    position: static;
+    margin-top: 1rem;
+    text-align: center;
+    width: 100%;
+  }
+  
+  /* Lối tắt nổi Zalo/Hotline tiện lợi trên điện thoại */
+  #zalo-float {
+    bottom: 1.5rem !important;
+    right: 1.5rem !important;
+    gap: 0.5rem !important;
+  }
+  .zalo-btn {
+    height: 46px !important;
+    font-size: 0.78rem !important;
+    padding: 0 1rem !important;
+  }
+  .phone-btn {
+    width: 48px !important;
+    height: 48px !important;
+    font-size: 1.2rem !important;
+  }
+}
+
+@media (max-width: 360px) {
+  /* Tối ưu hóa tuyệt đối cho các dòng điện thoại siêu nhỏ cổ điển */
+  h1.hero-title {
+    font-size: 1.9rem !important;
+  }
+  h2.sec-title {
+    font-size: 1.5rem !important;
+  }
+  .nav-phone {
+    font-size: 0.8rem;
+  }
+  .btn-primary, .btn-ghost, .btn-cta-dark {
+    padding: 0.8rem 1.5rem !important;
+    font-size: 0.8rem !important;
+  }
+}
+
+/* KHÔI PHỤC CON TRỎ CHUỘT MẶC ĐỊNH HỆ THỐNG */
+body, a, button, select, input, .g-item, .filter-btn, 
+.btn-primary, .btn-ghost, .btn-nav, .calc-btn, .cf-submit, 
+.zalo-btn, .phone-btn, .mobile-menu-btn, .mobile-close {
   cursor: auto !important;
 }
 
-a,
-button,
-select,
-.g-item,
-.filter-btn,
-.btn-primary,
-.btn-ghost,
-.btn-nav,
-.calc-btn,
-.cf-submit,
-.zalo-btn,
-.phone-btn,
-.mobile-menu-btn,
-.mobile-close,
-input[type="range"]::-webkit-slider-thumb {
+a, button, select, .g-item, .filter-btn, .btn-primary, 
+.btn-ghost, .btn-nav, .calc-btn, .cf-submit, .zalo-btn, 
+.phone-btn, .mobile-menu-btn, .mobile-close,
+input[type=range]::-webkit-slider-thumb {
   cursor: pointer !important;
 }
 
